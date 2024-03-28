@@ -1,2 +1,2 @@
-- (home)[https://github.com/Team-Usay/docs/wiki]
-- (Project Ideation with market research)[https://github.com/Team-Usay/docs/wiki/Project-Ideation-with-market-research]
+- [home](https://github.com/Team-Usay/docs/wiki)
+- [Project Ideation with market research](https://github.com/Team-Usay/docs/wiki/Project-Ideation-with-market-research)
