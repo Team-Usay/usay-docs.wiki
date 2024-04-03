@@ -1,2 +1,3 @@
 - [home](https://github.com/Team-Usay/docs/wiki)
 - [Project Ideation with market research](https://github.com/Team-Usay/docs/wiki/Project-Ideation-with-market-research)
+- [Sprint 1 Feature](https://github.com/Team-Usay/usay-docs/wiki/Sprint-1-Feature)
