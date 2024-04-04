@@ -3,3 +3,4 @@
 - [System Flowchart](https://github.com/Team-Usay/usay-docs/wiki/System-Flowchart)
 - [ER Diagram](https://github.com/Team-Usay/usay-docs/wiki/ER-Diagram)
 - [Sprint 1 Feature](https://github.com/Team-Usay/usay-docs/wiki/Sprint-1-Feature)
+- [Q1 : Fine-tuning design](https://github.com/Team-Usay/usay-docs/wiki/1%EC%B0%A8-%EB%AA%A8%EB%8D%B8-%ED%8C%8C%EC%9D%B8%ED%8A%9C%EB%8B%9D-%EC%84%A4%EA%B3%84-%EC%A7%88%EB%AC%B8)
